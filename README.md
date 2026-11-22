@@ -10,7 +10,7 @@ A mobile app concept that brings team management, fixtures, stats, communication
 
 *This was an academic project for my Human Computer Interaction (HCI) course.*  
 
-* [Watch the prototype video on LinkedIn](https://www.linkedin.com/posts/muhammad-huzaifa-qureshi_hci-uxdesign-uidesign-activity-7335944541285310464-u-vo)
+[Watch the prototype video on LinkedIn](https://www.linkedin.com/posts/muhammad-huzaifa-qureshi_hci-uxdesign-uidesign-activity-7335944541285310464-u-vo)
 
 ## Process
 
