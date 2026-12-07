@@ -1,4 +1,4 @@
-<img src="assets/LOGO.jpg" alt="Tournify Cricket Logo" width="200">  
+![Logo](assets/LOGO.jpg) 
 
 Academic Project  
 
