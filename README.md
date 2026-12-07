@@ -1,5 +1,7 @@
 <img src="assets/LOGO.jpg" alt="Tournify Cricket Logo" width="200">  
 
+Academic Project  
+
 How do local street cricket organizers keep track of teams, stats and fees when everything happens over WhatsApp and scattered spreadsheets?
 
 **Tournify Cricket** answers that with one simple flow for everyone involved.  
